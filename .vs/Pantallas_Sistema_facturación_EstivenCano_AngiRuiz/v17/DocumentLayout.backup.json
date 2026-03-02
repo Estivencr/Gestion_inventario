@@ -3,24 +3,34 @@
   "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|c:\\users\\usuario\\source\\repos\\pantallas_sistema_facturaci\u00F3n_estivencano_angiruiz\\frmregistroproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|solutionrelative:frmregistroproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|c:\\users\\usuario\\source\\repos\\pantallas_sistema_facturaci\u00F3n_estivencano_angiruiz\\frmadminseguridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|solutionrelative:frmadminseguridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|solutionrelative:frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|c:\\users\\usuario\\source\\repos\\pantallas_sistema_facturaci\u00F3n_estivencano_angiruiz\\frmcategoriaproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|solutionrelative:frmcategoriaproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|solutionrelative:frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{8DA355AC-AB92-4C56-BBCB-7762EC6FD5F3}|..\\CapaDatos\\CapaDatos.csproj|c:\\users\\usuario\\source\\repos\\capadatos\\categoriadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|c:\\users\\usuario\\source\\repos\\pantallas_sistema_facturaci\u00F3n_estivencano_angiruiz\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|solutionrelative:frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|c:\\users\\usuario\\source\\repos\\pantallas_sistema_facturaci\u00F3n_estivencano_angiruiz\\frmcategoriaproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|solutionrelative:frmcategoriaproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|c:\\users\\usuario\\source\\repos\\pantallas_sistema_facturaci\u00F3n_estivencano_angiruiz\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|solutionrelative:frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1683E25E-7F55-4B98-BB3A-F830FB8AB51C}|Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz.csproj|solutionrelative:frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5846BC16-FEEE-4F8A-979E-C62EEE56A9F7}|..\\CapaNegocio\\CapaNegocio.csproj|c:\\users\\usuario\\source\\repos\\capanegocio\\categoriabll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,65 +40,107 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FrmProductos.cs",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmProductos.cs",
-              "RelativeDocumentMoniker": "FrmProductos.cs",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmProductos.cs",
-              "RelativeToolTip": "FrmProductos.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAqwDoAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "FrmAdminSeguridad.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmAdminSeguridad.cs",
+              "RelativeDocumentMoniker": "FrmAdminSeguridad.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmAdminSeguridad.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmAdminSeguridad.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T23:49:46.758Z"
+              "WhenOpened": "2026-03-02T00:04:24.312Z",
+              "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FrmRegistroProducto.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmRegistroProducto.cs",
-              "RelativeDocumentMoniker": "FrmRegistroProducto.cs",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmRegistroProducto.cs [Dise\u00F1o]",
-              "RelativeToolTip": "FrmRegistroProducto.cs [Dise\u00F1o]",
+              "DocumentIndex": 1,
+              "Title": "FrmCategoriaProductos.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmCategoriaProductos.cs",
+              "RelativeDocumentMoniker": "FrmCategoriaProductos.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmCategoriaProductos.cs",
+              "RelativeToolTip": "FrmCategoriaProductos.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBAAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T23:17:40.323Z",
+              "WhenOpened": "2026-03-01T23:03:17.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmCategoriaProductos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmCategoriaProductos.cs",
+              "RelativeDocumentMoniker": "FrmCategoriaProductos.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmCategoriaProductos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmCategoriaProductos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T22:57:16.591Z",
               "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "FrmProductos.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmProductos.cs",
-              "RelativeDocumentMoniker": "FrmProductos.cs",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmProductos.cs [Dise\u00F1o]",
-              "RelativeToolTip": "FrmProductos.cs [Dise\u00F1o]",
+              "Title": "CategoriaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\CapaDatos\\CategoriaDAL.cs",
+              "RelativeDocumentMoniker": "..\\CapaDatos\\CategoriaDAL.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\CapaDatos\\CategoriaDAL.cs",
+              "RelativeToolTip": "..\\CapaDatos\\CategoriaDAL.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T23:07:48.936Z"
+              "WhenOpened": "2026-03-01T23:13:42.189Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "FrmClientes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmClientes.cs",
+              "RelativeDocumentMoniker": "FrmClientes.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmClientes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmClientes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T00:11:04.101Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "FrmPrincipal.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmPrincipal.cs",
               "RelativeDocumentMoniker": "FrmPrincipal.cs",
               "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmPrincipal.cs [Dise\u00F1o]",
               "RelativeToolTip": "FrmPrincipal.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T15:37:45.614Z"
+              "WhenOpened": "2026-02-25T15:37:45.614Z",
+              "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "FrmPrincipal.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmPrincipal.cs",
               "RelativeDocumentMoniker": "FrmPrincipal.cs",
               "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pantallas_Sistema_facturaci\u00F3n_EstivenCano_AngiRuiz\\FrmPrincipal.cs",
               "RelativeToolTip": "FrmPrincipal.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAUwDYAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T19:05:03.661Z"
+              "WhenOpened": "2026-02-25T19:05:03.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriaBLL.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\CapaNegocio\\CategoriaBLL.cs",
+              "RelativeDocumentMoniker": "..\\CapaNegocio\\CategoriaBLL.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\CapaNegocio\\CategoriaBLL.cs",
+              "RelativeToolTip": "..\\CapaNegocio\\CategoriaBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T23:14:44.258Z",
+              "EditorCaption": ""
             }
           ]
         }

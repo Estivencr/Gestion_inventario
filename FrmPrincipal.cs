@@ -49,5 +49,12 @@ namespace Pantallas_Sistema_facturación_EstivenCano_AngiRuiz
             productos.MdiParent = this;
             productos.Show();
         }
+
+        private void categoriasToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmCategoriaProductos categorias = new FrmCategoriaProductos();
+            categorias.MdiParent = this;
+            categorias.Show();
+        }
     }
 }
