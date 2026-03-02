@@ -56,5 +56,12 @@ namespace Pantallas_Sistema_facturación_EstivenCano_AngiRuiz
             categorias.MdiParent = this;
             categorias.Show();
         }
+
+        private void seguridadToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            FrmAdminSeguridad seguridad = new FrmAdminSeguridad();
+            seguridad.MdiParent = this;
+            seguridad.Show();
+        }
     }
 }

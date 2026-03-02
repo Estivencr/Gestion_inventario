@@ -125,6 +125,7 @@
             this.txtDocumento.Name = "txtDocumento";
             this.txtDocumento.Size = new System.Drawing.Size(177, 22);
             this.txtDocumento.TabIndex = 10;
+            this.txtDocumento.TextChanged += new System.EventHandler(this.txtDocumento_TextChanged);
             // 
             // btnActualizar
             // 
@@ -177,6 +178,7 @@
             this.Controls.Add(this.label1);
             this.Name = "FrmRegistroClientes";
             this.Text = "FrmRegistroClientes";
+            this.Load += new System.EventHandler(this.FrmRegistroClientes_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

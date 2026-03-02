@@ -1,4 +1,5 @@
-﻿using System;
+﻿using CapaNegocio;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,6 +13,7 @@ namespace Pantallas_Sistema_facturación_EstivenCano_AngiRuiz
 {
     public partial class FrmClientes : Form
     {
+        ClienteBLL clienteBLL = new ClienteBLL();
         public FrmClientes()
         {
             InitializeComponent();
@@ -24,14 +26,19 @@ namespace Pantallas_Sistema_facturación_EstivenCano_AngiRuiz
 
         private void btnNuevo_Click(object sender, EventArgs e)
         {
-            FrmRegistroClientes registroClientes = new FrmRegistroClientes();
-            registroClientes.ShowDialog();
+            FrmRegistroClientes frm = new FrmRegistroClientes();
+            frm.ShowDialog();
+            CargarClientes();
         }
 
         private void FrmClientes_Load(object sender, EventArgs e)
         {
-            EstiloGrid();
-            this.Dock = DockStyle.Fill;
+            CargarClientes();
+        }
+
+        private void CargarClientes()
+        {
+            dgvClientes.DataSource = clienteBLL.MostrarClientes();
         }
 
         private void EstiloGrid()
@@ -74,8 +81,17 @@ namespace Pantallas_Sistema_facturación_EstivenCano_AngiRuiz
 
         private void btnEditar_Click(object sender, EventArgs e)
         {
-            FrmRegistroClientes registroClientes = new FrmRegistroClientes();
-            registroClientes.ShowDialog();
+            if (dgvClientes.CurrentRow == null) return;
+
+            FrmRegistroClientes frm = new FrmRegistroClientes();
+
+            frm.IdCliente = Convert.ToInt32(
+                dgvClientes.CurrentRow.Cells[0].Value);
+
+            frm.ShowDialog();
+            CargarClientes();
         }
+
+
     }
 }

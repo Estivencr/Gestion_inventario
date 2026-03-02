@@ -32,7 +32,7 @@
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.txtUsuario = new System.Windows.Forms.TextBox();
-            this.txtContrasena = new System.Windows.Forms.TextBox();
+            this.txtClave = new System.Windows.Forms.TextBox();
             this.SuspendLayout();
             // 
             // btnIngresar
@@ -70,19 +70,19 @@
             this.txtUsuario.Size = new System.Drawing.Size(134, 22);
             this.txtUsuario.TabIndex = 3;
             // 
-            // txtContrasena
+            // txtClave
             // 
-            this.txtContrasena.Location = new System.Drawing.Point(180, 255);
-            this.txtContrasena.Name = "txtContrasena";
-            this.txtContrasena.Size = new System.Drawing.Size(134, 22);
-            this.txtContrasena.TabIndex = 4;
+            this.txtClave.Location = new System.Drawing.Point(180, 255);
+            this.txtClave.Name = "txtClave";
+            this.txtClave.Size = new System.Drawing.Size(134, 22);
+            this.txtClave.TabIndex = 4;
             // 
             // FrmLogin
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(402, 450);
-            this.Controls.Add(this.txtContrasena);
+            this.Controls.Add(this.txtClave);
             this.Controls.Add(this.txtUsuario);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
@@ -102,6 +102,6 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.TextBox txtUsuario;
-        private System.Windows.Forms.TextBox txtContrasena;
+        private System.Windows.Forms.TextBox txtClave;
     }
 }
